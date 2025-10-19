@@ -12,7 +12,7 @@
 
 ## Diagrama de flujo de procesos
 
-<img width="3243" height="565" alt="Untitled diagram-2025-10-19-233704" src="https://github.com/user-attachments/assets/015f15ad-1062-4707-9d7b-9191dee80fe0" />
+<img alt="image" src="https://github.com/user-attachments/assets/015f15ad-1062-4707-9d7b-9191dee80fe0" />
 
 
 ## Despliegue
