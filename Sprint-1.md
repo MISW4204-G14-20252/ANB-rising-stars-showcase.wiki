@@ -12,33 +12,8 @@
 
 ## Diagrama de flujo de procesos
 
-```mermaid
-flowchart LR
-    A[Cliente] -->|Carga un video| B[FastAPI]
-    A -->|Consulta estado| B
-    B -->|Encola tarea| C[Cola de Mensajes Redis]
-    C -->|Entrega tarea| D[Worker Asincrono]
-    D -->|Accede al archivo| E[Almacenamiento de Archivos]
-    D -->|Actualiza estado a procesado| F[Base de Datos PostgreSQL]
-    B -->|Lee estado actual| F
-    F -->|Devuelve resultado| B
-    B -->|Responde al cliente| A
+<img width="3243" height="565" alt="Untitled diagram-2025-10-19-233704" src="https://github.com/user-attachments/assets/015f15ad-1062-4707-9d7b-9191dee80fe0" />
 
-    subgraph Sistema
-        B
-        C
-        D
-        E
-        F
-    end
-
-    classDef process fill:#c3e6cb,stroke:#2e7d32,stroke-width:1px;
-    classDef data fill:#b3e5fc,stroke:#0277bd,stroke-width:1px;
-    classDef user fill:#fff9c4,stroke:#fbc02d,stroke-width:1px;
-
-    class A user;
-    class B,C,D process;
-    class E,F data;
 
 ## Despliegue
 
