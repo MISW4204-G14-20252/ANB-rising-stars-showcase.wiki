@@ -1,8 +1,10 @@
 # Documentación
 
+## Documentación de la API
+
 ## Modelo de datos
 
-## Documentación de la API
+<img alt="image" src="https://github.com/user-attachments/assets/ef6836b8-b2c5-4acf-8213-2e3c10e3e156" />
 
 ## Diagrama de componentes
 
