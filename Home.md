@@ -16,4 +16,4 @@ ds.cardenass@uniandes.edu.co
 
 ## índice
 
-1. [Entrega 1]()
+1. [Entrega 1](https://github.com/MISW4204-G14-20252/ANB-rising-stars-showcase/wiki/Entrega-1)
