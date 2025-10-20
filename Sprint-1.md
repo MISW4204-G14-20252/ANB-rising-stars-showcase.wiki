@@ -17,6 +17,10 @@
 
 ## Despliegue
 
+La información y pasos a seguir para desplegar la aplicación se encuentran en el archivo README del repositorio.
+
 ## Reporte de análisis de SonarQube
+
+## Pruebas de carga
 
 ## Video de Sustentación
