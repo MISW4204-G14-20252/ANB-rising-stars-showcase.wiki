@@ -98,4 +98,4 @@ El throughput cayó de 3.6 a 2.1 solicitudes/minuto, lo que evidencia **saturaci
 
 ## Video de Sustentación
 
-Link del video[https://youtu.be/2JvYmvUSge0]
+[Link del video](https://youtu.be/2JvYmvUSge0)
