@@ -23,4 +23,9 @@ La información y pasos a seguir para desplegar la aplicación se encuentran en 
 
 ## Pruebas de carga
 
+En la carpeta docs del repositorio, se encuentra el archivo LoadTest.jmx que posee toda la estructura necesaria para poder ejecutar las pruebas de carga en casa uno de los endpoints que posee la aplicación. Para este análisis sólo se tomará en consideración el endpoint de cargar videos ya que este es el más pesado y el que más cuellos de botella podría llegar a ocasionar. Para este, se tomó un un número de hilos de 22 y tiempo de ramp-up de 20 segundos. El resumen del reporte dado por JMeter se puede apreciar a continuación:
+
+
+<img alt="image" src="https://github.com/user-attachments/assets/67728345-8932-44de-aa8b-333603a4c0ac" />
+
 ## Video de Sustentación
