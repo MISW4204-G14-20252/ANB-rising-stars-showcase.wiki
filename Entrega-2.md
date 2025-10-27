@@ -1,5 +1,5 @@
 ## Diagrama de Componentes
-<img width="1924" height="1208" alt="image" src="https://github.com/user-attachments/assets/5ecebf31-26ff-4136-b037-c0a41c4266f7" />
+<img src="https://github.com/user-attachments/assets/5ecebf31-26ff-4136-b037-c0a41c4266f7" style="max-width:100%; height:auto;" alt="imagen" />
 
 
 ## Diagrama de Despliegue
