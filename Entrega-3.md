@@ -1,6 +1,7 @@
 # Diagrama de despliegue
 
 <img src="https://github.com/user-attachments/assets/d3afa459-f3ad-4eb7-a786-7df750e1f88a" style="max-width:100%; height:auto;" alt="imagen" />
+
 ---
 
 La arquitectura propuesta despliega la aplicación en Amazon Web Services (AWS) dentro de una VPC que integra los servicios requeridos para la escalabilidad de la capa web.
