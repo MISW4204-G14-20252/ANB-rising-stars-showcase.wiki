@@ -65,8 +65,3 @@ Flujo del worker:
 De esta forma, los workers no necesitan acceso directo al sistema de archivos del backend, solo las credenciales de AWS.
 
 ---
-
-### d) Configuración de entorno
-
-Se agregaron las siguientes variables de entorno (a `.env` y `docker-compose.yaml`):
-
