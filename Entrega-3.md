@@ -13,7 +13,7 @@ En conjunto, esta arquitectura garantiza escalabilidad, balanceo de carga, proce
 
 # Migración de almacenamiento local a AWS S3
 
-## 🎯 1. Objetivo
+## 1. Objetivo
 
 Reemplazar el sistema de archivos local (NFS) por **Amazon S3** para almacenar videos subidos y procesados por el sistema.  
 Beneficios principales:
