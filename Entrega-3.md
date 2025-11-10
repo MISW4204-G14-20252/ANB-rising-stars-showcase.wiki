@@ -11,7 +11,7 @@ La capa de datos está soportada por Amazon RDS (PostgreSQL), que almacena la in
 
 En conjunto, esta arquitectura garantiza escalabilidad, balanceo de carga, procesamiento asíncrono y almacenamiento distribuido, cumpliendo con los requerimientos establecidos para la Entrega 3 del proyecto.
 
-# MIGRACIÓN DE ALMACENAMIENTO LOCAL A AWS S3
+# Migración del almacenamiento NFS a S3
 
 ## 1. Objetivo de la migración
 
