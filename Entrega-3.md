@@ -1,5 +1,7 @@
 ## Diagrama de despliegue
-<img width="2048" height="1013" alt="image" src="https://github.com/user-attachments/assets/d3afa459-f3ad-4eb7-a786-7df750e1f88a" />
+
+<img src="https://github.com/user-attachments/assets/d3afa459-f3ad-4eb7-a786-7df750e1f88a" style="max-width:100%; height:auto;" alt="imagen" />
+
 La arquitectura propuesta despliega la aplicación en Amazon Web Services (AWS) dentro de una VPC que integra los servicios requeridos para la escalabilidad de la capa web.
 El tráfico proveniente de los clientes (usuarios o Postman) llega al Application Load Balancer (ALB), que distribuye las solicitudes hacia un Auto Scaling Group con hasta tres instancias EC2 configuradas con Nginx y FastAPI, garantizando la disponibilidad y el balanceo de carga de la API REST.
 
